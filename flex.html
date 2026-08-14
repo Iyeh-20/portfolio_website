@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Responsive Bio + Landing Page</title>
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+body {
+    background-color: #140A2A;
+    color: #E5E5E5;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+header {
+    background-color: #1F1235;
+    padding: 15px 30px;
+    border-bottom: 2px solid #F472B6;
+  }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+.logo {
+    color: #F472B6;
+    font-weight: bold;
+    font-size: 20px;
+  }
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: #E5E5E5;
+    text-decoration: none;
+  }
+main {
+    padding: 40px 30px;
+  }
+.bio-section {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    background-color: #1F1235;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+  }
+.bio-img {
+    width: 200px;
+    height: 200px;
+    background-color: #2D1B4E;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+.bio-text h1 {
+    color: #F472B6;
+    margin-bottom: 10px;
+  }
+.features {
+    display: flex; 
+    gap: 20px;
+    justify-content: space-between;
+  }
+.feature-card {
+    background-color: #1F1235;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+  }
+footer {
+    background-color: #1F1235;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #F472B6;
+    margin-top: 40px;
+  }
+@media (max-width: 600px) {
+    .navbar {
+      flex-direction: column;
+      gap: 15px;
+    }
+    .nav-links {
+      flex-direction: column; 
+      gap: 10px;
+    }
+    .bio-section {
+      flex-direction: column;
+      text-align: center;
+    }
+    .features {
+      flex-direction: column;
+    }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyBrand</div>
+      <ul class="nav-links">
+        <li><a href="#bio">Bio</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="bio-section" id="bio">
+      <div class="bio-img"></div>
+      <div class="bio-text">
+        <h1>Hi, I'm [Your Name]</h1>
+        <p>Writer | Aspiring Developer | Passionate about building tech solutions that impact communities. This is my responsive bio page.</p>
+      </div>
+    </section>
+    <section id="features">
+      <h2 style="text-align:center; margin-bottom:20px; color:#F472B6;">What I Do</h2>
+      <div class="features">
+        <div class="feature-card">
+          <h3>Web Development</h3>
+          <p>Building responsive websites with HTML, CSS, and Flexbox.</p>
+        </div>
+        <div class="feature-card">
+          <h3>UI Design</h3>
+          <p>Creating clean and modern user interfaces.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Community Impact</h3>
+          <p>Using tech to solve real problems in my community.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <p>© 2026 [Your Name]. All rights reserved. | eojo@pau.edu.ng</p>
+  </footer>
+
+</body>
+</html>
